@@ -1,6 +1,4 @@
-# Welcome to the TOGA wiki!
-
-## Introduction
+# Introduction
 TOGA is a new method that integrates gene annotation, inferring orthologs and classifying genes as intact or lost.
 
 TOGA implements a novel machine learning based paradigm to infer orthologous genes between related species and to accurately distinguish orthologs from paralogs or processed pseudogenes.
@@ -9,7 +7,7 @@ This tutorial explains how to get started using TOGA. It shows how to install an
 
 TO BE FILLED 
 
-## Detailed documentation
+# Detailed documentation
 
 - Prerequisites
 - Installation
@@ -19,6 +17,6 @@ TO BE FILLED
 - [FAQ](https://github.com/hillerlab/TOGA/wiki/FAQ)
 - Contributing
 
-## Citing
+# Citing
 
 Kirilenko BM, Munegowda C, Osipova E, Jebb D, Sharma V, Blumer M, Morales AE, Ahmed AW, Kontopoulos DG, Hilgers L, Lindblad-Toh K, Karlsson EK, Zoonomia Consortium, Hiller M. [Integrating gene annotation with orthology inference at scale.](https://www.science.org/stoken/author-tokens/ST-1161/full) Science, 380(6643), eabn3107, 2023
