@@ -9,7 +9,7 @@ TO BE FILLED
 
 # Detailed documentation
 
-- Prerequisites
+- [Prerequisites](https://github.com/hillerlab/TOGA/wiki/Prerequisites)
 - Installation
 - Usage and best practices
 - Interpreting results
