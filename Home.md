@@ -8,7 +8,7 @@ To be filled.
 - Usage
 - Output
 - Troubleshooting
-- FAQ
+- [FAQ](https://github.com/hillerlab/TOGA/wiki/FAQ)
 - Contributing
 
 ## Citing
