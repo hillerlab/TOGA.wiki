@@ -9,7 +9,7 @@ TO BE FILLED
 
 # Detailed documentation
 
-- [Installation and configuration](https://github.com/hillerlab/TOGA/wiki/Installation and configuration)
+- [Installation and configuration](https://github.com/hillerlab/TOGA/wiki/[Installation and configuration](https://github.com/hillerlab/TOGA/wiki/Installation-and-configuration))
 - Usage and best practices
 - Interpreting results
 - Troubleshooting
