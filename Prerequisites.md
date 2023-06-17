@@ -19,11 +19,11 @@ Furthermore, TOGA requires [nextflow](https://www.nextflow.io/) to run parallel 
 
 You can install Nextflow using one of the following methods:
 
-bash
-Copy code
+```bash
 curl -fsSL https://get.nextflow.io | bash
 # OR
 conda install -c bioconda nextflow
+```
 
 If you've downloaded Nextflow using curl, move the Nextflow executable to a directory that's accessible via your $PATH variable.
 Please note that Nextflow requires Java >=8.
