@@ -13,7 +13,7 @@ TO BE FILLED
 - [Installation and configuration](https://github.com/hillerlab/TOGA/wiki/Installation-and-configuration)
 - Usage and best practices
 - Interpreting results
-- Troubleshooting
+- [Troubleshooting](https://github.com/hillerlab/TOGA/wiki/Troubleshooting)
 - [FAQ](https://github.com/hillerlab/TOGA/wiki/FAQ)
 - Contributing
 
