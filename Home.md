@@ -15,7 +15,7 @@ TO BE FILLED
 - [Interpreting results](https://github.com/hillerlab/TOGA/wiki/Interpreting-results)
 - [Troubleshooting](https://github.com/hillerlab/TOGA/wiki/Troubleshooting)
 - [FAQ](https://github.com/hillerlab/TOGA/wiki/FAQ)
-- Contributing
+- [Contributing](https://github.com/hillerlab/TOGA/wiki/Contributing)
 
 # Citing
 
