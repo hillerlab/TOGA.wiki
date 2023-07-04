@@ -1,3 +1,5 @@
+[Parent page - Interpreting results](https://github.com/hillerlab/TOGA/wiki/Interpreting-results)
+
 ### Bed to Gff
 
 `bedToGenePred query_annotation.bed stdout | genePredToGtf stdin query_annotation.gtf`
