@@ -17,12 +17,14 @@ Normal range.
 
 By default, 0.5 is used as a threshold to differentiate orthologs from paralogs.
 
-# -1
+# Score == -1
 
 Spanning chains.
-In this case, chain covers the gene entirely, however, there is no alignment between chain and exons.
+-1 in the orthology scores file means that the chain is spanning - has no alignment to the coding part of the gene. For such cases, we cannot compute the full set of features properly, and xgboost model is inapplicable.
+In 99% of cases, it means that the gene in the respective locus is either missing or is deleted.
+However, TOGA still tries to annotate such cases.
 
-# -2
+# Score == -2
 
 Processed pseudogenes.
 They have a very specific set of features so Machine Learning was not used to identify them.
