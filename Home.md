@@ -12,6 +12,7 @@ TO BE FILLED
 
 - [Installation and configuration](https://github.com/hillerlab/TOGA/wiki/Installation-and-configuration)
 - Usage and best practices
+- [Creating Custom XGBoost Models for TOGA](https://github.com/hillerlab/TOGA/wiki/Creating-Custom-XGBoost-Models-for-TOGA)
 - [Interpreting results](https://github.com/hillerlab/TOGA/wiki/Interpreting-results)
 - [Troubleshooting](https://github.com/hillerlab/TOGA/wiki/Troubleshooting)
 - [FAQ](https://github.com/hillerlab/TOGA/wiki/FAQ)
