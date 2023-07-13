@@ -39,6 +39,10 @@ relevant issues
 
 relevant issue: (https://github.com/hillerlab/TOGA/issues/58)
 
+## Converting output to different formats
+
+(https://github.com/hillerlab/TOGA/issues/56)
+
 # More detailed sections
 
 - [Understanding orthology scores](https://github.com/hillerlab/TOGA/wiki/Understantding-orthology-scores)
