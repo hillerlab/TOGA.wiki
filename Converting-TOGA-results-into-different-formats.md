@@ -1,5 +1,7 @@
 [Parent page - Interpreting results](https://github.com/hillerlab/TOGA/wiki/Interpreting-results)
 
+(https://github.com/hillerlab/TOGA/issues/56) TODO: check whether the issue is documented
+
 ## TOGA's bed file - query_annotation.bed
 
 TOGA saves the resulting annotation into a bed-12 formatted file.
