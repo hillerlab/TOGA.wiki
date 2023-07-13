@@ -31,3 +31,11 @@ Please note that Nextflow requires Java >=8.
 TOGA employs [CESAR2.0](https://github.com/hillerlab/CESAR2.0) to generate structural orthologs annotations. There is no need for manual installation, as the [configure.sh](https://github.com/hillerlab/TOGA/blob/master/configure.sh) script will handle this process.
 
 In addition, the script will train models for chain classification and compile all necessary binaries written in C.
+
+# Nextflow
+
+To write about custom configurations.
+Also, about custom strategy class if nextflow does not fit (will be relevant for 1.1.5)
+
+relevant issues:
+[probably solved](https://github.com/hillerlab/TOGA/issues/59)
