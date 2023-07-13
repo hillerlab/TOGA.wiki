@@ -11,6 +11,8 @@ to be filled
 
 ### U12 introns data
 
+[relevant issue](https://github.com/hillerlab/TOGA/issues/68)
+
 to be filled
 
 ## Recommendations regarding genome alignments
