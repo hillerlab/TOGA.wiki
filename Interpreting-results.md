@@ -23,6 +23,9 @@ relevant issues
 
 * (https://github.com/hillerlab/TOGA/issues/76)
 
+## Output genes and isoforms
+
+relevant issue: (https://github.com/hillerlab/TOGA/issues/58)
 
 # More detailed sections
 
