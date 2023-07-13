@@ -44,9 +44,6 @@ relevant issues
 
 relevant issue: (https://github.com/hillerlab/TOGA/issues/58)
 
-## Converting output to different formats
-
-(https://github.com/hillerlab/TOGA/issues/56)
 
 # More detailed sections
 
@@ -54,3 +51,6 @@ relevant issue: (https://github.com/hillerlab/TOGA/issues/58)
 - [Converting TOGA results into different formats](https://github.com/hillerlab/TOGA/wiki/Converting-TOGA-results-into-different-formats)
 - [Building multiple codon alignments](https://github.com/hillerlab/TOGA/wiki/Building-multiple-codon-alignments)
 
+#### Using TOGA results as input for other tools
+[Evidence modeller](https://github.com/hillerlab/TOGA/issues/28)
++ to be filled
