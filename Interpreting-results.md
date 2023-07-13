@@ -17,7 +17,7 @@ relevant issues
 
 [transcript vs gene losses](https://github.com/hillerlab/TOGA/issues/64)
 
-### Plotting inactivating mutations
+## Plotting inactivating mutations
 
 Potentially worths another page.
 (https://github.com/hillerlab/TOGA/issues/45)
@@ -40,10 +40,15 @@ relevant issues
 
 * (https://github.com/hillerlab/TOGA/issues/76)
 
-## Output genes and isoforms
+## Query annotation fasta
+
+Everything related to the query annotation which is produced by TOGA.
+
+[relevant issue 1](https://github.com/hillerlab/TOGA/issues/74)
+
+### Output genes and isoforms
 
 relevant issue: (https://github.com/hillerlab/TOGA/issues/58)
-
 
 # More detailed sections
 
