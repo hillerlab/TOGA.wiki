@@ -17,6 +17,18 @@ relevant issues
 
 [transcript vs gene losses](https://github.com/hillerlab/TOGA/issues/64)
 
+## Interpreting rejection reasons
+
+Sometimes, TOGA can not process a reference transcript due to variety of reasons.
+For example, the reference transcript has no alignment to the query genome or can be corrupted (reading frame contains not 3N nucleotides, etc)
+
+These cases should be documented in this section
+
+related issues:
+
+[term definition in file gene_rejaction_reasons.tsv](https://github.com/hillerlab/TOGA/issues/53)
+
+
 ## Interpreting codon.fasta
 
 relevant issues
