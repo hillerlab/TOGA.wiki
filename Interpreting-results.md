@@ -14,7 +14,8 @@ to be filled
 ## Interpreting codon.fasta
 
 relevant issues
-https://github.com/hillerlab/TOGA/issues/76
+
+* (https://github.com/hillerlab/TOGA/issues/76)
 
 
 # More detailed sections
