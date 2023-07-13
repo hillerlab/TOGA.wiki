@@ -17,6 +17,11 @@ relevant issues
 
 [transcript vs gene losses](https://github.com/hillerlab/TOGA/issues/64)
 
+### Plotting inactivating mutations
+
+Potentially worths another page.
+(https://github.com/hillerlab/TOGA/issues/45)
+
 ## Interpreting rejection reasons
 
 Sometimes, TOGA can not process a reference transcript due to variety of reasons.
