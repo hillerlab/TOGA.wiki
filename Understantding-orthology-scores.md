@@ -17,6 +17,8 @@ Normal range.
 
 By default, 0.5 is used as a threshold to differentiate orthologs from paralogs.
 
+[Issue related to negative scores](https://github.com/hillerlab/TOGA/issues/70)
+
 # Score == -1
 
 Spanning chains.
