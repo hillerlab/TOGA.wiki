@@ -27,7 +27,7 @@ These cases should be documented in this section
 related issues:
 
 [term definition in file gene_rejaction_reasons.tsv](https://github.com/hillerlab/TOGA/issues/53)
-
+[too long query locus - a technical reason](https://github.com/hillerlab/TOGA/issues/48)
 
 ## Interpreting codon.fasta
 
