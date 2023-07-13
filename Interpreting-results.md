@@ -11,6 +11,12 @@ For example, if for a transcript in the reference called `ENST00000123456` TOGA 
 
 to be filled
 
+## Interpreting gene loss classification
+
+relevant issues
+
+[transcript vs gene losses](https://github.com/hillerlab/TOGA/issues/64)
+
 ## Interpreting codon.fasta
 
 relevant issues
