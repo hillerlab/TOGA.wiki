@@ -39,3 +39,6 @@ Also, about custom strategy class if nextflow does not fit (will be relevant for
 
 relevant issues:
 [probably solved](https://github.com/hillerlab/TOGA/issues/59)
+
+issues that cannot be addressed directly:
+[user's system limitations](https://github.com/hillerlab/TOGA/issues/73)
