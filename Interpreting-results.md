@@ -59,3 +59,8 @@ relevant issue: (https://github.com/hillerlab/TOGA/issues/58)
 #### Using TOGA results as input for other tools
 [Evidence modeller](https://github.com/hillerlab/TOGA/issues/28)
 + to be filled
+
+
+#### Output fasta for proteomics
+
+Use this issue to fill the section: (https://github.com/hillerlab/TOGA/issues/85)
