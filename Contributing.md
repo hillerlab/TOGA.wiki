@@ -21,8 +21,21 @@ The main contributor, Bogdan Kirilenko, no longer works in Michael Hiller's lab 
 
 7. **Code Improvements:** There's an ongoing effort to enhance the code structure, for instance, by collecting all project-related constants and moving them into a `constants.py` module. Bogdan has initiated this process, and if you could continue this effort, it would be fantastic. Streamlining the code in such a way aids in maintaining a clean and organized codebase, which is crucial for the project’s sustainability and ease of understanding for all contributors.
 
-## Project structure and organization
+## Code Organization
 
+Below is a brief outline of the project's structure and the purpose of key files and directories:
+
+- `toga.py`: The main entry point of the application. Contains the `Toga` class responsible for executing the pipeline steps via the `run` function.
+- `configure.sh`: A script for installing dependencies, downloading CESAR2.0 from submodule, building C code into shared libraries, and running scripts to train the XGBoost model.
+- `parallel_jobs_manager.py`: Holds classes for executing jobs in parallel.
+- `modules/`: Directory housing modules necessary for running the pipeline.
+- `supply/`: Contains post-processing scripts and resources.
+- `nextflow_config_files/`: Holds templates for Nextflow config.
+- `ucsc_browser_visualisation/`: Code for the UCSC genome browser plugin.
+
+If you have any questions regarding the purpose of a specific file or need further clarification on code organization, feel free to reach out and we'll update this page accordingly.
+
+Suggestions for organizational improvements are always welcome!
 
 
 ## Note on External Dependencies
