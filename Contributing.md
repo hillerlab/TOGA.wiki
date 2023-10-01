@@ -1,22 +1,29 @@
 We're delighted that you're considering contributing to TOGA! This project is the culmination of significant effort and dedication, and your interest in aiding its further development is greatly appreciated.
 
+The main contributor, Bogdan Kirilenko, no longer works in Michael Hiller's lab but continues maintaining the project as an open-source initiative. Bogdan would be happy to review and pull changes from your forks.
+
+**Discussion Before Major or Scientific Changes:** We welcome contributions from Python developers with a solid background. However, any major or scientific changes that could affect the results—such as alterations to the logic of the orthology graph—should first be discussed with the scientific advisor, Michael. This ensures that the scientific integrity of the project remains intact.
+
+
 ## Areas for Contribution
 
-1. We welcome contributions from Python developers with a solid background. However, given the scientific nature of this project, any major changes should first be discussed with the original author (Bogdan) and the scientific supervisor, Michael. Here are some key areas where your expertise can make a difference:
+1. **Enhancement of Testing and Quality Control:** Our goal is to refine our testing procedures and introduce robust quality control measures. For instance, the system should be able to flag potential issues, such as a significantly low number of orthologs for a large set of genes. For now, there's a simple procedure to check the number of crashed CESAR jobs, but having a module to verify all steps would be a significant improvement.
 
-2. Enhancement of Testing and Quality Control: Our goal is to refine our testing procedures to ensure not only the execution of the tests but also the validation of the results. We also aim to introduce robust quality control measures. For instance, the system should be able to flag potential issues, such as a significantly low number of orthologs for a large set of genes.
+2. **Improvement of Logging:** With TOGA operating numerous parallel processes, enhancing our logging system, especially for parallel steps, is crucial. If you have expertise in Python logging in a multi-process environment, your insights would be extremely beneficial.
 
-3. Improvement of Logging: TOGA operates numerous parallel processes, which adds a layer of complexity to our logging system. If you have expertise in Python logging, especially in a multi-process environment, your insights would be extremely beneficial.
+3. **Code Refactoring and Bug Fixes:** The current codebase could benefit from better organization and bug fixes. If you notice code duplications (like two almost identical functions), unused functions, or branches that are never executed, feel free to suggest refactorings. Contributions like [this one](https://github.com/hillerlab/TOGA/pull/100) that fixed the U12 argument correctness check, or [this one](https://github.com/hillerlab/TOGA/pull/101) that added an argument to control TOGA predicted gene prefix, are highly valued.
 
-4. Code Refactoring: The current codebase is extensive and could benefit from better organization. If you have experience in refactoring, your skills could greatly enhance the readability and maintainability of our code.
+4. **Documentation:** While Bogdan and Michael are primarily responsible for this, if you have a comprehensive understanding of the project and can contribute to the documentation, your input would be highly valuable.
 
-Documentation: While the original author is primarily responsible for this task, if you have a comprehensive understanding of the project and can contribute to the documentation, your input would be highly valuable.
+5. **Parallelization Module Improvements:** TOGA executes many jobs in parallel, and enhancing the stability or flexibility of our parallelization module is highly appreciated. For instance, making the Nextflow workflow more stable or introducing additional parallelization strategies could significantly improve the performance and reliability of TOGA.
 
-## Getting started
+6. **Containerization:** Containerization could be immensely helpful yet challenging. The goal is to ensure that TOGA, when executed on a cluster, can run parallel jobs on systems like Slurm efficiently, despite the potential permissions hurdles. Considering the constraints, Singularity might be a more fitting containerization solution as it is designed to handle HPC environments and has the capability to operate seamlessly across various cluster configurations.
 
-If you're eager to contribute, please reach out to us with a detailed plan of what you intend to work on. We'll review your proposal, provide feedback, and guide you on the best way to proceed.
+7. **Code Improvements:** There's an ongoing effort to enhance the code structure, for instance, by collecting all project-related constants and moving them into a `constants.py` module. Bogdan has initiated this process, and if you could continue this effort, it would be fantastic. Streamlining the code in such a way aids in maintaining a clean and organized codebase, which is crucial for the project’s sustainability and ease of understanding for all contributors.
 
-Your contributions will significantly enhance this tool, benefiting the entire scientific community. We eagerly anticipate your involvement!
+## Project structure and organization
+
+
 
 ## Note on External Dependencies
 
