@@ -42,3 +42,11 @@ relevant issues:
 
 issues that cannot be addressed directly:
 [user's system limitations](https://github.com/hillerlab/TOGA/issues/73)
+
+# System resources requirements - draft
+
+Although TOGA may run on a machine with quite limited resources, it is recommended to use a relatively powerful cluster to perform computations in a reasonable amount of time.
+
+From (https://github.com/hillerlab/TOGA/issues/96)
+- Can you please tell me what it would take computationally (capacity and time) to process human genome reference, and one bat genome through the toga process including Make Lastz Chains?
+- We need about 1000 CPU hours for the whole procedure. Best to have a compute cluster with a few hundred cores.
