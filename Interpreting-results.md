@@ -50,6 +50,10 @@ Everything related to the query annotation which is produced by TOGA.
 
 relevant issue: (https://github.com/hillerlab/TOGA/issues/58)
 
+### Filtering bed output
+
+[See Michael's reply here](https://github.com/hillerlab/TOGA/issues/90)
+
 # More detailed sections
 
 - [Understanding orthology scores](https://github.com/hillerlab/TOGA/wiki/Understantding-orthology-scores)
