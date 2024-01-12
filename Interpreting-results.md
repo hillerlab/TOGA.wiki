@@ -9,7 +9,7 @@ For example, if for a transcript in the reference called `ENST00000123456` TOGA 
 
 # Selected topics
 
-to be filled
+- [TOGA output directory structure](https://github.com/hillerlab/TOGA/wiki/Output-directory-structure)
 
 ## Interpreting gene loss classification
 
