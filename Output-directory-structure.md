@@ -6,7 +6,6 @@
 ├── loss_summ_data.tsv
 ├── nucleotide.fasta
 ├── orthology_classification.tsv
-├── orthology_scores.tsv
 ├── project_args.json
 ├── prot.fasta
 ├── query_annotation.bed
@@ -35,6 +34,7 @@
 │   ├── inact_mut_data
 │   │   └── ... raw detected inactivating mutations data
 │   ├── intermediate.bed
+|   ├── orthology_scores.tsv
 │   ├── paralogs.txt
 │   ├── predefined_glp_cesar_split.tsv
 │   ├── rejected
